@@ -6,8 +6,8 @@ Home page for json-c:
   Caution: do NOT use sources from svn.metaparadigm.com, they are old.
 
 Prerequisites:
-`	gcc (or another C compiler)`
-`	libtool`
+`gcc (or another C compiler)`
+`libtool`
 
 	If you're not using a release tarball, you'll also need:
 `	autoconf (autoreconf)`
